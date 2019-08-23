@@ -12,7 +12,6 @@ Let's add some code on this page
   printf("Hello World!!");
 }`
 
-
 Let's learn how to create a link
 
 This is the link to [KLETECH](https://www.kletech.ac.in)
