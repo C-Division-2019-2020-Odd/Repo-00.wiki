@@ -17,6 +17,8 @@ Let's learn how to create a link
 
 This is the link to [KLETECH](https://www.kletech.ac.in)
 
+Adding image from system
+
 
 If you want to embed images, this is how you do it:
 
