@@ -16,3 +16,4 @@ printf("Hello World!!");
 }`
 
 Let's now add an Image on the wiki page
+![Flower](https://github.com/C-Division-2019-2020-Odd/Repo-00/blob/master/flower_wiki.jpg?raw=true)
